@@ -1,0 +1,175 @@
+{
+  "metadata": {
+    "source": "GeoNames cities15000",
+    "source_url": "https://download.geonames.org/export/dump/cities15000.zip",
+    "documentation_url": "https://download.geonames.org/export/dump/readme.txt",
+    "license": "CC BY 4.0",
+    "source_archive_sha256": "5603948370fac70d775f116301f5eae1d83c1e67ad4b43e98db77b7e2a55d2bb",
+    "population_minimum": 100000,
+    "candidate_count": 5861,
+    "feature_codes": [
+      "PPL",
+      "PPLA",
+      "PPLA2",
+      "PPLA3",
+      "PPLA4",
+      "PPLC",
+      "PPLG"
+    ],
+    "ranking": "Annual warming at the model cell containing each city reference point; descending. Ties use descending recorded population, then GeoNames ID.",
+    "climate_comparison": {
+      "model": "ACCESS-CM2",
+      "scenario": "SSP2-4.5",
+      "member": "r1i1p1f1",
+      "variable": "tas",
+      "units": "°C",
+      "grid": "gn",
+      "baseline": [
+        1995,
+        2014
+      ],
+      "future": [
+        2081,
+        2100
+      ],
+      "source": "https://storage.googleapis.com/cmip6/cmip6-zarr-consolidated-stores.csv",
+      "stores": {
+        "historical": "gs://cmip6/CMIP6/CMIP/CSIRO-ARCCSS/ACCESS-CM2/historical/r1i1p1f1/Amon/tas/gn/v20191108/",
+        "ssp245": "gs://cmip6/CMIP6/ScenarioMIP/CSIRO-ARCCSS/ACCESS-CM2/ssp245/r1i1p1f1/Amon/tas/gn/v20191108/"
+      },
+      "method": "Future minus historical monthly means, weighted by days in month; temperature differences in K equal differences in °C.",
+      "season_method": "Pool the listed calendar months within each 20-year period; DJF is a climatological average, not a series of complete cross-year winters.",
+      "spatial_method": "Latitude-band and global means use cosine-of-latitude weights and include both land and ocean.",
+      "precision_decimals": 4,
+      "seasons": [
+        {
+          "id": "annual",
+          "label": "Annual",
+          "months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "id": "DJF",
+          "label": "Dec–Feb",
+          "months": [
+            12,
+            1,
+            2
+          ]
+        },
+        {
+          "id": "MAM",
+          "label": "Mar–May",
+          "months": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "id": "JJA",
+          "label": "Jun–Aug",
+          "months": [
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "id": "SON",
+          "label": "Sep–Nov",
+          "months": [
+            9,
+            10,
+            11
+          ]
+        }
+      ]
+    },
+    "limitations": "Recorded populations have different reference years. This ranks city reference points in this dataset, not precise city forecasts. Nearby cities may share a grid cell."
+  },
+  "cities": [
+    {
+      "geonames_id": 6137270,
+      "name": "Saguenay",
+      "display_name": "Saguenay, Canada",
+      "country_code": "CA",
+      "population": 148886,
+      "latitude": 48.41675,
+      "longitude": -71.06573,
+      "annual_warming": 5.1409,
+      "grid_center": {
+        "latitude": 48.125,
+        "longitude": -70.3125
+      }
+    },
+    {
+      "geonames_id": 6169141,
+      "name": "Trois-Rivières",
+      "display_name": "Trois-Rivières, Canada",
+      "country_code": "CA",
+      "population": 144472,
+      "latitude": 46.34515,
+      "longitude": -72.5477,
+      "annual_warming": 5.1007,
+      "grid_center": {
+        "latitude": 46.875,
+        "longitude": -72.1875
+      }
+    },
+    {
+      "geonames_id": 581049,
+      "name": "Arkhangel’sk",
+      "display_name": "Arkhangelsk, Russia",
+      "country_code": "RU",
+      "population": 349742,
+      "latitude": 64.5461,
+      "longitude": 40.55183,
+      "annual_warming": 5.0879,
+      "grid_center": {
+        "latitude": 64.375,
+        "longitude": 40.3125
+      }
+    },
+    {
+      "geonames_id": 496285,
+      "name": "Severodvinsk",
+      "display_name": "Severodvinsk, Russia",
+      "country_code": "RU",
+      "population": 194292,
+      "latitude": 64.55825,
+      "longitude": 39.82971,
+      "annual_warming": 5.0879,
+      "grid_center": {
+        "latitude": 64.375,
+        "longitude": 40.3125
+      }
+    },
+    {
+      "geonames_id": 6325494,
+      "name": "Québec",
+      "display_name": "Québec City, Canada",
+      "country_code": "CA",
+      "population": 531902,
+      "latitude": 46.81228,
+      "longitude": -71.21454,
+      "annual_warming": 5.0363,
+      "grid_center": {
+        "latitude": 46.875,
+        "longitude": -70.3125
+      }
+    }
+  ]
+}
